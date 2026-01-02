@@ -1,0 +1,16 @@
+# Node
+node_modules/
+
+# Hardhat
+artifacts/
+cache/
+coverage/
+typechain-types/
+
+# Environment
+.env
+
+# Logs
+*.log
+
+
